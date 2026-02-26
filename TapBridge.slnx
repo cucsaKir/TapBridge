@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TapBridge/TapBridge.vcxproj" Id="9502d0ba-ca8a-4f46-a797-103d5e10d37f" />
+</Solution>
