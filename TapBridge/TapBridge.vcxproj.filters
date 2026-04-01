@@ -24,9 +24,15 @@
     <ClCompile Include="bridge.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="tap_install.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="tap_interface.h">
+      <Filter>Исходные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="tap_install.h">
       <Filter>Исходные файлы</Filter>
     </ClInclude>
   </ItemGroup>
